@@ -1,363 +1,566 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wintrack Brands</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Products | Wintrack Pharmaceuticals</title>
+    <meta name="description" content="Explore Wintrack Pharmaceuticals brands and formulations—prescription therapies, quality-controlled medicines, and interactive product preview.">
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <!-- Modern Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-<link rel="icon" href="logo.png" type="image/png">
-<!-- AOS Animation Library -->
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const hamburgerBtn = document.querySelector('.hamburger');
 
-        navMenu.classList.toggle('open');
+    <div id="overlay"></div>
 
-        if (navMenu.classList.contains('open')) {
-            hamburgerBtn.style.display = 'none'; // Hide hamburger
-        } else {
-            hamburgerBtn.style.display = 'block'; // Show hamburger again
-        }
-    }
-</script>
-    <header>
-        <div class="headerMainDiv">
-            <div class="headerlogoWithText">
-                <img src="logo.png" alt="Wintrack Pharmaceutical Logo" class="logo">
-                <h1>Wintrack Pharmaceuticals</h1>
-            </div>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="logo.png" alt="Wintrack Pharmaceutical Logo">
+                <span>Wintrack Pharmaceuticals</span>
+            </a>
 
-          <!-- Hamburger Button -->
-            <button class="hamburger" onclick="toggleDrawer()">☰</button>
+            <button class="hamburger" id="openDrawerBtn" aria-label="Open menu">&#9776;</button>
 
-          
-         <!-- Updated Hamburger Menu HTML with Professional Touch -->
-<nav class="navbarLinks">
-    <ul id="navMenu">
-        <!-- Top Section: Logo + Close Button -->
-        <div style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;">
-            <img src="logo.png" alt="Logo" style="height: 40px;">
-            <button class="close-btn" onclick="toggleDrawer()">&times;</button>
-        </div>
+            <nav class="navbar-links" id="navMenu">
+                <div class="drawer-top mobile-only">
+                    <img src="logo.png" alt="Logo" style="height: 40px; background: #fff; padding: 4px 8px; border-radius: 8px;">
+                   
+                </div>
 
-        <!-- Navigation Links -->
-        <li><a href="index.html">Home</a></li>
-        <li><a href="aboutus.html">About Us</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="policies.html">Policies & Rules</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-<a href="contact.html#reach" class="cta-btn">Reach Out To Us</a>
-      <!-- CTA Button -->
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="policies.html">Policies &amp; Rules</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#reach" class="cta-btn">Reach Out To Us</a></li>
+                </ul>
 
-<!-- Contact Info -->
-<div class="mobile-only mobile-contact">
-    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
-    <p><i class="fas fa-envelope"></i> <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a></p>
-</div>
+                <div class="mobile-only mobile-contact">
+                    <p><i class="fas fa-phone-alt"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 6px;"><i class="fas fa-envelope"></i> <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a></p>
+                </div>
 
-<!-- Social Icons -->
-<div class="mobile-only mobile-social">
-    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn">
-        <i class="fab fa-linkedin"></i>
-    </a>
-    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook">
-        <i class="fab fa-facebook-f"></i>
-    </a>
-</div>
-<div class="mobile-only mobile-contacts">
-    <img src="whitelogo.png" alt="Logo" style=" margin-left: 25px; height: 40px;"><p8>Create A Difference For Success!</p8>
-</div>
-    </ul>
-</nav>
-
+                <div class="mobile-only mobile-social">
+                    <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </nav>
         </div>
     </header>
 
-<div id="overlay" onclick="toggleDrawer()"></div>
-<script>
-    function toggleDrawer() {
-        const navMenu = document.getElementById('navMenu');
-        const overlay = document.getElementById('overlay');
-
-        navMenu.classList.toggle('open');
-        overlay.classList.toggle('active');
-
-        if (navMenu.classList.contains('open')) {
-            overlay.style.display = 'block'; // Show overlay
-        } else {
-            overlay.style.display = 'none'; // Hide overlay
-        }
-    }
-    </script>
     <main>
-
-        <section id="products">
-            <div class="container">
-                <br><br>
-                <h2 data-aos="fade-up"><b>Wintrack Brands</b></h2>
-                <p data-aos="fade-right">We provide a diverse range of pharmaceutical products designed to meet your health needs, including prescription medications.</p><br>
-              <div class="product-grid" class="product-scroll" data-aos="zoom-in">
-    <div class="product-item">
-        <img src="anan-d.jpeg" alt="Product new.2">
-    </div>
-    <div class="product-item">
-        <img src="myslate.jpeg" alt="Product new.1">
-    </div>
-    <div class="product-item">
-        <img src="1.jpg" alt="Product 1">
-    </div>
-    <div class="product-item">
-        <img src="2.jpg" alt="Product 2">
-    </div>
-
-    <div class="product-item" >
-        <img src="3.jpg" alt="Product 3">
-    </div>
-    <div class="product-item" >
-        <img src="4.jpg" alt="Product 4">
-    </div>
-    <div class="product-item"   >
-        <img src="5.jpg" alt="Product 5">
-    </div>
-    <div class="product-item"   >
-        <img src="6.jpg" alt="Product 6">
-    </div>
-    <div class="product-item"   >
-        <img src="7.jpg" alt="Product 7">
-    </div>
-    <div class="product-item"   >
-        <img src="8.jpg" alt="Product 8">
-    </div>
-    <div class="product-item"   >
-        <img src="9.jpg" alt="Product 9">
-    </div>
-    <div class="product-item"   >
-        <img src="10.jpg" alt="Product 10">
-    </div>
-    <div class="product-item"   >
-        <img src="11.png" alt="Product 11">
-    </div>
-    <div class="product-item"   >
-        <img src="12.png" alt="Product 12">
-    </div>
-    <div class="product-item"   >
-        <img src="13.png" alt="Product 13">
-    </div>
-    <div class="product-item"   >
-        <img src="14.jpg" alt="Product 14">
-    </div>
-    <div class="product-item"   >
-        <img src="15.jpg" alt="Product 15">
-    </div>
-    <div class="product-item"   >
-        <img src="16.jpg" alt="Product 16">
-    </div>
-    <div class="product-item"   >
-        <img src="17.jpg" alt="Product 17">
-    </div>
-    <div class="product-item"   >
-        <img src="18.jpg" alt="Product 18">
-    </div>
-    <div class="product-item"   >
-        <img src="19.jpg" alt="Product 19">
-    </div>
-    <div class="product-item"   >
-        <img src="20.jpg" alt="Product 20">
-    </div>
-    <div class="product-item"   >
-        <img src="21.jpg" alt="Product 21">
-    </div>
-    <div class="product-item"   >
-        <img src="22.jpg" alt="Product 22">
-    </div>
-    <div class="product-item"   >
-        <img src="23.jpg" alt="Product 23">
-    </div>
-    <div class="product-item"   >
-        <img src="24.jpg" alt="Product 24">
-    </div>
-    <div class="product-item"   >
-        <img src="25.jpg" alt="Product 25">
-    </div>
-    <div class="product-item"   >
-        <img src="26.jpg" alt="Product 26">
-    </div>
-    <div class="product-item"   >
-        <img src="27.jpg" alt="Product 27">
-    </div>
-    <div class="product-item"   >
-        <img src="28.jpg" alt="Product 28">
-    </div>
-  
-    <div class="product-item"   >
-        <img src="30.jpg" alt="Product 30">
-    </div>
-    <div class="product-item"   >
-        <img src="31.jpg" alt="Product 31">
-    </div>
-    
-    <div class="product-item"   >
-        <img src="33.jpg" alt="Product 33">
-    </div>
-    <div class="product-item"   >
-        <img src="34.jpg" alt="Product 34">
-    </div>
-    <div class="product-item"   >
-        <img src="35.jpg" alt="Product 35">
-    </div>
-</div>
-
-
-                <br><br>
-               
+        <!-- Hero -->
+        <section class="page-hero">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="container page-hero-inner">
+                <div class="breadcrumb">
+                   
+                    <span>Products</span>
+                </div>
+                <h1>Wintrack <span>Brands</span></h1>
+                <p>
+                    We provide a diverse range of pharmaceutical products designed to meet your health needs,
+                    including prescription medications. Click any brand card to preview.
+                </p>
             </div>
         </section>
 
-<script>
-  const products = document.querySelectorAll('.product-item');
+        <!-- Product Catalog -->
+        <section id="products" class="pad">
+            <div class="container">
+                <div class="toolbar">
+                  <div class="filter-group" role="tablist" aria-label="Filter products">
+    <button class="filter-btn active" data-filter="all">All (74)</button>
+    <button class="filter-btn" data-filter="featured">Featured (2)</button>
+    <button class="filter-btn" data-filter="catalog">Brands (40)</button>
+    <button class="filter-btn" data-filter="literature">Literature (34)</button>
+</div>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="search" id="productSearch" placeholder="Search by brand or number..." aria-label="Search products">
+                    </div>
+                </div>
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('show');   // scroll down → show
-      } else {
-        entry.target.classList.remove('show'); // scroll up → hide
-      }
-    });
-  }, { threshold: 0.2 }); // 20% visible hone par trigger hoga
+               <div class="product-grid" id="productGrid">
 
-  products.forEach(product => {
-    observer.observe(product);
-  });
-</script>
+    <div class="product-card" data-category="featured" data-name="Anan-D">
+        <img src="anan-d.jpeg" alt="Anan-D">
+        <div class="p-body"><strong>Anan-D</strong><span class="p-tag">Featured</span></div>
+    </div>
+
+    <div class="product-card" data-category="featured" data-name="Myslate">
+        <img src="myslate.jpeg" alt="Myslate">
+        <div class="p-body"><strong>Myslate</strong><span class="p-tag">Featured</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Dozolin">
+        <img src="1.jpeg" alt="Dozolin">
+        <div class="p-body"><strong>Dozolin</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Calnes K">
+        <img src="2.jpeg" alt="Calnes K">
+        <div class="p-body"><strong>Calnes K</strong><span class="p-tag">Wintrack</span></div>
+    </div>
 
 
-<!-- Popup Modal -->
-<div id="imgModal" class="modal">
-  <span class="close">&times;</span>
-  <img class="modal-content" id="modalImg">
+
+                   <div class="product-card" data-category="catalog" data-name="Cefsis">
+        <img src="22.jpeg" alt="Cefsis">
+        <div class="p-body"><strong>Cefsis</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+                   
+   
+
+    <div class="product-card" data-category="catalog" data-name="Cefpam">
+        <img src="4.jpeg" alt="Cefpam">
+        <div class="p-body"><strong>Cefpam</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+                    <div class="product-card" data-category="catalog" data-name="EZL">
+        <img src="30.jpeg" alt="EZL">
+        <div class="p-body"><strong>EZL</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+                   
+
+
+    <div class="product-card" data-category="catalog" data-name="Lumale">
+        <img src="6.jpeg" alt="Lumale">
+        <div class="p-body"><strong>Lumale</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Le-One">
+        <img src="7.jpeg" alt="Le-One">
+        <div class="p-body"><strong>Le-One</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="WinCal-D">
+        <img src="8.jpeg" alt="WinCal-D">
+        <div class="p-body"><strong>WinCal-D</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Lizex">
+        <img src="9.jpeg" alt="Lizex">
+        <div class="p-body"><strong>Lizex</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Mucal-D">
+        <img src="10.jpeg" alt="Mucal-D">
+        <div class="p-body"><strong>Mucal-D</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Pincofer-F">
+        <img src="11.jpeg" alt="Pincofer-F">
+        <div class="p-body"><strong>Pincofer-F</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="B-Panta">
+        <img src="12.jpeg" alt="B-Panta">
+        <div class="p-body"><strong>B-Panta</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Vitomil">
+        <img src="13.jpeg" alt="Vitomil">
+        <div class="p-body"><strong>Vitomil</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Marflox">
+        <img src="14.jpeg" alt="Marflox">
+        <div class="p-body"><strong>Marflox</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Whincid">
+        <img src="15.jpeg" alt="Whincid">
+        <div class="p-body"><strong>Whincid</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Ciprotek">
+        <img src="16.jpeg" alt="Ciprotek">
+        <div class="p-body"><strong>Ciprotek</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="WinCobal">
+        <img src="17.jpeg" alt="WinCobal">
+        <div class="p-body"><strong>WinCobal</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Moxzam">
+        <img src="18.jpeg" alt="Moxzam">
+        <div class="p-body"><strong>Moxzam</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Markcit">
+        <img src="19.jpeg" alt="Markcit">
+        <div class="p-body"><strong>Markcit</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="WhinCogin">
+        <img src="20.jpeg" alt="WhinCogin">
+        <div class="p-body"><strong>WhinCogin</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Beta-Dis">
+        <img src="21.jpeg" alt="Beta-Dis">
+        <div class="p-body"><strong>Beta-Dis</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Neurofol">
+        <img src="3.jpeg" alt="Neurofol">
+        <div class="p-body"><strong>Neurofol</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Well-Pro">
+        <img src="23.jpeg" alt="Well-Pro">
+        <div class="p-body"><strong>Well-Pro</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Painmark">
+        <img src="24.jpeg" alt="Painmark">
+        <div class="p-body"><strong>Painmark</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Welzim">
+        <img src="25.jpeg" alt="Welzim">
+        <div class="p-body"><strong>Welzim</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="WhinZin">
+        <img src="26.jpeg" alt="WhinZin">
+        <div class="p-body"><strong>WhinZin</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="RubiWin">
+        <img src="27.jpeg" alt="RubiWin">
+        <div class="p-body"><strong>RubiWin</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Velair">
+        <img src="28.jpeg" alt="Velair">
+        <div class="p-body"><strong>Velair</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Vitaz">
+        <img src="29.jpeg" alt="Vitaz">
+        <div class="p-body"><strong>Vitaz</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Famfer">
+        <img src="5.jpeg" alt="Famfer">
+        <div class="p-body"><strong>Famfer</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Bronky">
+        <img src="31.jpeg" alt="Bronky">
+        <div class="p-body"><strong>Bronky</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Aultacran">
+        <img src="32.jpeg" alt="Aultacran">
+        <div class="p-body"><strong>Aultacran</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Calrol">
+        <img src="33.jpeg" alt="Calrol">
+        <div class="p-body"><strong>Calrol</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Multi Cough">
+        <img src="34.jpeg" alt="Multi Cough">
+        <div class="p-body"><strong>Multi Cough</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Winpro">
+        <img src="35.jpeg" alt="Winpro">
+        <div class="p-body"><strong>Winpro</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Markcef">
+        <img src="36.jpeg" alt="Markcef">
+        <div class="p-body"><strong>Markcef</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Gynozene">
+        <img src="37.jpeg" alt="Gynozene">
+        <div class="p-body"><strong>Gynozene</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+
+    <div class="product-card" data-category="catalog" data-name="Montewns">
+        <img src="38.jpeg" alt="Montewns">
+        <div class="p-body"><strong>Montewns</strong><span class="p-tag">Wintrack</span></div>
+    </div>
+                 
+<!-- Literature Section -->
+
+<div class="product-card" data-category="literature" data-name="Anan-D Literature">
+    <img src="anandliterature.jpg" alt="Anan-D Literature">
+    <div class="p-body"><strong>Anan-D</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Myslate Literature">
+    <img src="myslate.jpg" alt="Myslate Literature">
+    <div class="p-body"><strong>Myslate</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Dozolin Literature">
+    <img src="dozolin.jpg" alt="Dozolin Literature">
+    <div class="p-body"><strong>Dozolin</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Calnes K Literature">
+    <img src="calnesk.jpg" alt="Calnes K Literature">
+    <div class="p-body"><strong>Calnes K</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Neurofol Literature">
+    <img src="neurofol.jpg" alt="Neurofol Literature">
+    <div class="p-body"><strong>Neurofol</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Cefpam Literature">
+    <img src="cefpam.jpg" alt="Cefpam Literature">
+    <div class="p-body"><strong>Cefpam</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Famfer Literature">
+    <img src="famfer.jpg" alt="Famfer Literature">
+    <div class="p-body"><strong>Famfer</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Lumale Literature">
+    <img src="lumale.jpg" alt="Lumale Literature">
+    <div class="p-body"><strong>Lumale</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="Le-One Literature">
+    <img src="leone.jpg" alt="Le-One Literature">
+    <div class="p-body"><strong>Le-One</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="WinCal-D Literature">
+    <img src="WHINCALD.jpg" alt="WinCal-D Literature">
+    <div class="p-body"><strong>WinCal-D</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Lizex Literature">
+    <img src="lizex.jpg" alt="Lizex Literature">
+    <div class="p-body"><strong>Lizex</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Mucal-D Literature">
+    <img src="mucald.jpg" alt="Mucal-D Literature">
+    <div class="p-body"><strong>Mucal-D</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="Pincofer-F Literature">
+    <img src="pincoferf.jpg" alt="Pincofer-F Literature">
+    <div class="p-body"><strong>Pincofer-F</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="B-Panta Literature">
+    <img src="bpanta.jpg" alt="B-Panta Literature">
+    <div class="p-body"><strong>B-Panta</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Vitomil Literature">
+    <img src="vitomil.jpg" alt="Vitomil Literature">
+    <div class="p-body"><strong>Vitomil</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Marflox Literature">
+    <img src="marflox.jpg" alt="Marflox Literature">
+    <div class="p-body"><strong>Marflox</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Whincid Literature">
+    <img src="whincid.jpg" alt="Whincid Literature">
+    <div class="p-body"><strong>Whincid</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Ciprotek Literature">
+    <img src="ciprotek.jpg" alt="Ciprotek Literature">
+    <div class="p-body"><strong>Ciprotek</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="WinCobal Literature">
+    <img src="wincobal.jpg" alt="WinCobal Literature">
+    <div class="p-body"><strong>WinCobal</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="Moxzam Literature">
+    <img src="moxzam.jpg" alt="Moxzam Literature">
+    <div class="p-body"><strong>Moxzam</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Markcit Literature">
+    <img src="markcit.jpg" alt="Markcit Literature">
+    <div class="p-body"><strong>Markcit</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="WhinCogin Literature">
+    <img src="whincogin.jpg" alt="WhinCogin Literature">
+    <div class="p-body"><strong>WhinCogin</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Beta-Dis Literature">
+    <img src="betadis.jpg" alt="Beta-Dis Literature">
+    <div class="p-body"><strong>Beta-Dis</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Cefsis Literature">
+    <img src="cefsisliterature.jpeg" alt="Cefsis Literature">
+    <div class="p-body"><strong>Cefsis</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Well-Pro Literature">
+    <img src="wellpro.jpg" alt="Well-Pro Literature">
+    <div class="p-body"><strong>Well-Pro</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Painmark Literature">
+    <img src="painmark.jpg" alt="Painmark Literature">
+    <div class="p-body"><strong>Painmark</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Welzim Literature">
+    <img src="welzim.jpg" alt="Welzim Literature">
+    <div class="p-body"><strong>Welzim</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="WhinZin Literature">
+    <img src="whinzin.jpg" alt="WhinZin Literature">
+    <div class="p-body"><strong>WhinZin</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="RubiWin Literature">
+    <img src="rubiwin.jpg" alt="RubiWin Literature">
+    <div class="p-body"><strong>RubiWin</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="Velair Literature">
+    <img src="velair.jpg" alt="Velair Literature">
+    <div class="p-body"><strong>Velair</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="Vitaz Literature">
+    <img src="vitaz.jpg" alt="Vitaz Literature">
+    <div class="p-body"><strong>Vitaz</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="EZL Literature">
+    <img src="ezl.jpg" alt="EZL Literature">
+    <div class="p-body"><strong>EZL</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="Bronky Literature">
+    <img src="bronky.jpg" alt="Bronky Literature">
+    <div class="p-body"><strong>Bronky</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Aultacran Literature">
+    <img src="aultacran.jpg" alt="Aultacran Literature">
+    <div class="p-body"><strong>Aultacran</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Calrol Literature">
+    <img src="calrol.jpg" alt="Calrol Literature">
+    <div class="p-body"><strong>Calrol</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="Multi Cough Literature">
+    <img src="multicough.jpg" alt="Multi Cough Literature">
+    <div class="p-body"><strong>Multi Cough</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="Winpro Literature">
+    <img src="winpro.jpg" alt="Winpro Literature">
+    <div class="p-body"><strong>Winpro</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<div class="product-card" data-category="literature" data-name="Markcef Literature">
+    <img src="markcef.jpg" alt="Markcef Literature">
+    <div class="p-body"><strong>Markcef</strong><span class="p-tag">Literature</span></div>
+</div>
+
+<!--<div class="product-card" data-category="literature" data-name="Gynozene Literature">
+    <img src="gynozene.jpg" alt="Gynozene Literature">
+    <div class="p-body"><strong>Gynozene</strong><span class="p-tag">Literature</span></div>
+</div>-->
+
+<div class="product-card" data-category="literature" data-name="Montewns Literature">
+    <img src="montewns.jpg" alt="Montewns Literature">
+    <div class="p-body"><strong>Montewns</strong><span class="p-tag">Literature</span></div>
 </div>
 
 
-<script>
-// Get modal elements
-var modal = document.getElementById("imgModal");
-var modalImg = document.getElementById("modalImg");
-var closeBtn = document.getElementsByClassName("close")[0];
-
-// All product images
-var images = document.querySelectorAll(".product-item img");
-
-images.forEach(img => {
-  img.onclick = function(){
-    modal.style.display = "block";
-    modalImg.src = this.src;
-  }
-});
-
-// Close modal
-closeBtn.onclick = function() {
-  modal.style.display = "none";
-}
-
-// Close modal on outside click
-window.onclick = function(event) {
-  if (event.target == modal) {
-    modal.style.display = "none";
-  }
-}
-
-</script>
-
-     
 
 
+                   
+                   
+                   
+                   
 
+</div>
 
+                <div class="empty-state" id="emptyState">No matching brands found.</div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-left">
-                <p><i style="color: #d3d0d0;">Wintrack Pharmaceuticals</i><br><br> 𝐖𝐢𝐧𝐭𝐫𝐚𝐜𝐤 𝐏𝐡𝐚𝐫𝐦𝐚𝐜𝐞𝐮𝐭𝐢𝐜𝐚𝐥𝐬 has very highly professional team in all departments of the company.</p>
-            </div>
-            <div class="footer-center footer-info">
-                <p><i class="fas fa-map-marker-alt"></i> Address: B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh</p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:02134814060">+92 213 481 4060</a></p>
-                <hr class="footer-divider">
-                <p><i class="fas fa-envelope"></i> Email:
-                    <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a> |
-                    <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
-                </p>
-                <hr class="footer-divider">
-            </div>
-
-            <div class="footer-section social-connect">
-                <p>Stay Connected with Us!</p>
-                <hr class="divider-line">
-                <div class="social-media-icons">
-                    <a href="https://www.instagram.com/wintrack.pharma_official?igsh=ZWcxamNwZmFndGg0" target="_blank" class="social-icon" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals/mycompany" target="_blank" class="social-icon" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://www.facebook.com/wintrackpharma" target="_blank" class="social-icon" aria-label="Facebook">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
-                </div>
-            </div>
-
-
-
-        </div>
-        <div class="footer-bottom">
-              <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
-            <img src="whitelogo.png" alt="Wintrack Pharmaceutical Logo" class="footer-logo">
-        </div>
-    </footer>
-    <div class="bottom">
-        <!-- Footer content -->
-        <div class="bottom-arrow" onclick="scrollToTop()">
-            &#8593;
-            <!-- This is the up arrow symbol. You can use an icon or image if you prefer. -->
+    <!-- Product Image Popup Modal -->
+    <div id="productModal" class="img-modal" aria-hidden="true">
+        <div class="img-modal-box">
+            <button class="img-modal-close" id="closeProductModal" aria-label="Close popup">&times;</button>
+            <img id="modalProductImg" src="" alt="Product preview">
+            
         </div>
     </div>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Wintrack Pharmaceuticals</h3>
+                    <p><strong>Wintrack Pharmaceuticals</strong> has a very highly professional team in all departments of the company.</p>
+                </div>
+                <div>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--green-bright); margin-right: 8px;"></i> B, 115, Block 3 Gulshan-e-Iqbal, Karachi, Sindh</p>
+                    <p style="margin-top: 10px;"><i class="fas fa-phone-alt" style="color: var(--green-bright); margin-right: 8px;"></i> <a href="tel:+922134814060">+92 213 481 4060</a></p>
+                    <p style="margin-top: 10px;"><i class="fas fa-envelope" style="color: var(--green-bright); margin-right: 8px;"></i>
+                        <a href="mailto:info@wintrack-pharmaceuticals.com">info@wintrack-pharmaceuticals.com</a> |
+                        <a href="mailto:wintrackpharma@gmail.com">wintrackpharma@gmail.com</a>
+                    </p>
+                </div>
+                <div>
+                    <p style="font-weight: 600; color: var(--white);">Stay Connected with Us!</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/wintrack.pharma_official" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/wintrack-pharmaceuticals" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/wintrackpharma" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Wintrack Pharmaceuticals. All rights reserved.</p>
+                <img src="logo.png" alt="Wintrack Logo" class="footer-logo-circle">
+            </div>
+        </div>
+    </footer>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+    <button class="top-btn" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
 
-    <script src="index.js"></script>
-
-<!-- AOS Animation Library -->
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-  AOS.init({
-    duration: 1000,  // animation speed in ms
-    once: true       // sirf ek bar animate hoga scroll pe
-  });
-</script>
-
-
+    <script src="index.js" defer></script>
 </body>
-
 </html>
