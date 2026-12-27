@@ -173,11 +173,11 @@ document.addEventListener('DOMContentLoaded', () => {
         const currentY = window.scrollY;
         if (header) {
             header.classList.toggle('scrolled', currentY > 20);
-            const drawerOpen = drawerOpen || (navMenu && navMenu.classList.contains('open'));
+            const isDrawerOpen = navMenu && navMenu.classList.contains('open');
             const lightboxOpen = document.querySelector('.lightbox.open');
             const modalOpen = document.querySelector('.img-modal.open');
 
-            if (drawerOpen || lightboxOpen || modalOpen || currentY <= 120) {
+           if (isDrawerOpen || lightboxOpen || modalOpen || currentY <= 120) {
                 header.classList.remove('header-hidden');
             } else if (currentY > lastScrollY + 8) {
                 header.classList.add('header-hidden');
